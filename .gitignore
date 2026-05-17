@@ -1,0 +1,28 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Logs and temporary analysis outputs
+*.log
+analysis_log.txt
+analysis_summary.txt
+run_openmm_log.txt
+
+# Large generated binaries
+*.dcd
+*.pdb
+
+# Local Git inspection files
+init_wild_git.txt
+wild_git_inspect.txt
+wild_git_status.txt
+
+# IDE files
+.vscode/
