@@ -1,0 +1,26 @@
+﻿python.exe : 1 warning generated.
+At line:1 char:1
++ & 'C:\Users\Kallal\Downloads\cu_md_project\.venv\Scripts\python.exe'  ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (1 warning generated.:String) [],  
+   RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Using OpenCL platform for GPU acceleration.
+Configured OpenCL platform 0 and device index 0.
+Minimizing...
+Equilibrating...
+Running production MD with GPU acceleration...
+#"Step","Potential Energy (kJ/mole)","Temperature (K)"
+1000,-6409527.5042924695,276.3402012699993
+2000,-6301948.616559505,294.1110530365115
+3000,-6269366.244350307,298.5315754433378
+4000,-6260855.375272315,299.5924262928093
+5000,-6256104.239609987,300.21212671349946
+6000,-6251078.399332982,300.05467293842787
+7000,-6254407.149963472,299.88582225662714
+8000,-6254125.553975154,300.4185583239348
+9000,-6255219.322418682,300.77728743329
+10000,-6254122.633342341,300.4670745299353
+Saving final structure...
+Simulation complete.

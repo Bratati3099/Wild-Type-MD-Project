@@ -1,0 +1,11 @@
+MD Trajectory Analysis Summary
+===============================
+Number of frames: 10
+Average SASA: 2417.1091 nm^2
+Maximum SASA: 2579.1748 nm^2
+Average radius of gyration: 7.8546 nm
+Maximum radius of gyration: 7.8567 nm
+Average hydrogen bonds: 0.09
+Maximum hydrogen bonds: 7
+Average RMSD: 85.2758 Å
+Average RMSF (per residue): 5.9263 Å
