@@ -1,0 +1,18 @@
+flowchart TD
+  A[Inputs: final.pdb + trajectory.dcd] --> B[Run MD: run_openmm_md.py]
+  B --> C[Trajectory files: trajectory.dcd, final.pdb, run_openmm_log.txt]
+  A --> D[Trajectory Analysis: analyze_md.py / write_summary.py]
+  D --> E1[rmsd.png]
+  D --> E2[rmsf.png]
+  D --> E3[rg.png]
+  D --> E4[hbonds.png]
+  D --> E5[sasa.png]
+  D --> E6[analysis_summary.txt]
+  A --> F[MM/GBSA: compute_mmgbsa.py]
+  F --> G[mmgbsa_binding_free_energy.txt]
+  C --> H[Logs: analyze_log.txt, analyze_stdout.txt, write_summary_log.txt]
+
+  style A fill:#f9f,stroke:#333,stroke-width:1px
+  style D fill:#9f9,stroke:#333,stroke-width:1px
+  style F fill:#9ff,stroke:#333,stroke-width:1px
+  style G fill:#ff9,stroke:#333,stroke-width:1px
